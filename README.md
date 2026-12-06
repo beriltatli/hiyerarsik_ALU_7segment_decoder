@@ -1,4 +1,4 @@
-# Project 1 – Hierarchical Design: Digital Calculator (ALU + 7-Segment Decoder)
+# Hierarchical Design: Digital Calculator (ALU + 7-Segment Decoder)
 
 ![Verilog](https://img.shields.io/badge/HDL-Verilog-blue) ![Simulator](https://img.shields.io/badge/simulated%20with-Icarus%20Verilog%2012-success) ![Course](https://img.shields.io/badge/course-EEM4005-orange) ![Style](https://img.shields.io/badge/design-hierarchical-8957e5) ![Tests](https://img.shields.io/badge/self--checking%20tests-2064%20passed-brightgreen) ![DigitalJS](https://img.shields.io/badge/demo-DigitalJS-informational)
 
